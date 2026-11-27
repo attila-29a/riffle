@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/Azridum/riffle"
+	"github.com/attila-29a/riffle"
 )
 
 func ExampleSlice() {

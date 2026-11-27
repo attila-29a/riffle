@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/Azridum/riffle"
+	"github.com/attila-29a/riffle"
 )
 
 var sizes = []int{10, 1_000, 100_000}

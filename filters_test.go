@@ -3,7 +3,7 @@ package riffle_test
 import (
 	"testing"
 
-	"github.com/Azridum/riffle"
+	"github.com/attila-29a/riffle"
 	"github.com/shoenig/test"
 )
 

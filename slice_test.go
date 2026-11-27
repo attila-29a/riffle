@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Azridum/riffle"
+	"github.com/attila-29a/riffle"
 	"github.com/shoenig/test"
 	"pgregory.net/rapid"
 )
