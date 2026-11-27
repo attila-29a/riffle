@@ -1,4 +1,4 @@
-module github.com/Azridum/riffle
+module github.com/attila-29a/riffle
 
 go 1.27.0
 
